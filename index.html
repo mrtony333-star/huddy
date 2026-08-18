@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alok Kumar | Web Developer &amp; C++ Programmer</title>
+  <meta name="description" content="Portfolio of Alok, a web developer and C++ programmer building clean, responsive websites and efficient C++ programs. View projects, skills and get in touch.">
+  <meta name="keywords" content="web developer, C++ programmer, front-end developer, portfolio, HTML, CSS, JavaScript, C++">
+  <meta name="author" content="Alok Kumar">
+  <meta property="og:title" content="Alok Kumar | Web Developer & C++ Programmer">
+  <meta property="og:description" content="Portfolio showcasing web development and C++ programming projects.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts: Space Grotesk (display), Inter (body), JetBrains Mono (code / utility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== LOADING SCREEN ===================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__box">
+      <span class="loader__bracket">&lt;</span>
+      <span class="loader__dot"></span>
+      <span class="loader__bracket">/&gt;</span>
+    </div>
+  </div>
+
+  <!-- ===================== BACKGROUND DECOR ===================== -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-decor__grid"></div>
+    <div class="bg-decor__glow bg-decor__glow--one"></div>
+    <div class="bg-decor__glow bg-decor__glow--two"></div>
+  </div>
+
+  <!-- ===================== SKIP LINK (a11y) ===================== -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner" aria-label="Primary">
+      <a href="#home" class="navbar__logo">
+        <span class="navbar__logo-bracket">&lt;</span>Alok<span class="navbar__logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="navbar__links" id="navLinks">
+        <li><a href="#home" class="nav-link active-link" data-nav>Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav>About</a></li>
+        <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-nav>Projects</a></li>
+        <li><a href="#services" class="nav-link" data-nav>Services</a></li>
+        <li><a href="#education" class="nav-link" data-nav>Education</a></li>
+        <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme" aria-pressed="false">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.4M12 19.1v2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>src/introduction.md</p>
+          <h1 class="hero__title">
+            Hello, I'm <span class="text-gradient">Alok</span>
+          </h1>
+          <h2 class="hero__role">
+            <span id="typedRole">Web Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p class="hero__desc">
+            I build fast, responsive websites with clean front-end code, and I write efficient
+            C++ programs to solve problems at the logic level. I care about readable code,
+            thoughtful UI and getting the small details right.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+            <a href="assets/Alok-Kumar-CV.pdf" class="btn btn--ghost btn--icon" download>
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hero__social" aria-label="Social links">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.08.78 2.18 0 1.57-.02 2.84-.02 3.23 0 .31.21.67.8.56A10.98 10.98 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            </a>
+            <a href="mailto:alok@example.com" aria-label="Send an email">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18v12H3V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3.5 6.5 8.5 7 8.5-7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <!-- Signature element: animated code editor window -->
+          <div class="editor" role="img" aria-label="Animated code editor showing a C++ struct being typed">
+            <div class="editor__bar">
+              <span class="editor__dot editor__dot--red"></span>
+              <span class="editor__dot editor__dot--yellow"></span>
+              <span class="editor__dot editor__dot--green"></span>
+              <div class="editor__tabs">
+                <span class="editor__tab editor__tab--active">developer.cpp</span>
+                <span class="editor__tab">index.html</span>
+              </div>
+            </div>
+            <pre class="editor__body"><code id="editorCode"></code></pre>
+          </div>
+          <div class="editor__glow" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>about.json</p>
+        <h2 class="section__title">About Me</h2>
+        <p class="section__subtitle">A quick look at who I am and how I got here.</p>
+      </div>
+
+      <div class="about">
+        <div class="about__media">
+          <div class="about__photo-frame">
+            <!-- Replace this placeholder image with your own profile photo -->
+            <img src="https://placehold.co/500x600/141a2e/6d5dfc?text=Your+Photo" alt="Portrait of Alok, web developer and C++ programmer" loading="lazy" class="about__photo">
+          </div>
+          <div class="about__badge">
+            <span class="about__badge-num">1+</span>
+            <span class="about__badge-label">Years learning to build</span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <h3 class="about__heading">Turning logic into interfaces, and interfaces into experiences.</h3>
+          <p class="about__text">
+            I'm a self-driven developer with a foot in two worlds: crafting responsive, user-friendly
+            websites with HTML, CSS and JavaScript, and writing efficient, well-structured programs in
+            C++. That combination shapes how I work &mdash; I think about performance and logic the way a
+            C++ programmer does, and about layout and experience the way a front-end developer does.
+          </p>
+          <p class="about__text about__text--more">
+            My journey started with simple static pages and console-based C++ programs, and has grown into
+            building full responsive interfaces and tackling data structures and algorithms. I enjoy the
+            process of breaking a problem down, sketching a plan, and building it back up into something
+            clean and functional. I'm currently focused on deepening my JavaScript skills and strengthening
+            my C++ fundamentals through consistent practice.
+          </p>
+          <button class="about__toggle" id="aboutToggle" type="button" aria-expanded="false">
+            Read More
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="about__stats" id="aboutStats">
+            <div class="stat">
+              <span class="stat__num" data-count="20">0</span>
+              <span class="stat__label">Projects Completed</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="8">0</span>
+              <span class="stat__label">Core Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="500">0</span>
+              <span class="stat__label">Hours of Practice</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="4">0</span>
+              <span class="stat__label">Certificates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section section--alt" id="skills">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>skills.h</p>
+        <h2 class="section__title">Skills &amp; Tools</h2>
+        <p class="section__subtitle">Technologies I use to design, build and reason about software.</p>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Each skill card animates its bar when scrolled into view -->
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="m1.5 2 1.8 19.9L12 24l8.7-2.1L22.5 2h-21Zm16.7 6.4H8.4l.2 2.6h9.4l-.7 7.6-5.3 1.5-5.3-1.5-.3-3.8h2.6l.2 1.9 2.8.8 2.8-.8.3-3.1H6.5l-.7-7.5h12.6l-.2 2.3Z"/></svg>
+            </span>
+            <span class="skill-card__percent">90%</span>
+          </div>
+          <h3 class="skill-card__name">HTML</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="90"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="m1.5 2 1.8 19.9L12 24l8.7-2.1L22.5 2h-21Zm16.6 6.4H8.1l.2 2.4h9.6l-.7 8-5.2 1.5-5.2-1.5-.3-3.8h2.4l.2 1.9 2.9.8 2.9-.8.3-3.2H6.3L5.7 5h12.6l-.2 2Z" opacity=".001"/><path fill="currentColor" d="M3.3 2h17.4l-1.6 17.8L12 22l-7.1-2.2L3.3 2Zm14.9 6.4H8.1l.3 2.7h9.5l-.8 8.6-5.1 1.4-5.1-1.4-.3-3.9h2.7l.2 1.9 2.5.7 2.5-.7.3-3.4H5.9L5.2 5h13.6l-.6 3.4Z"/></svg>
+            </span>
+            <span class="skill-card__percent">85%</span>
+          </div>
+          <h3 class="skill-card__name">CSS</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="85"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M0 0h24v24H0V0Zm22.03 17.3c-.17-1.09-.9-2-3.02-2.86-.74-.34-1.56-.58-1.8-1.13-.09-.34-.1-.53-.05-.73.15-.6.86-.79 1.42-.61.36.12.7.4.9.85.96-.62.96-.62 1.63-1.04-.25-.38-.38-.56-.55-.72-.58-.65-1.37-.98-2.65-.96l-.66.09c-.63.16-1.24.5-1.6.95-1.07 1.21-.77 3.33.53 4.2 1.28.94 3.16 1.15 3.4 2.03.23.87-.58 1.15-1.44 1.05a2.5 2.5 0 0 1-1.6-.97l-1.66.96c.2.45.42.65.76 1.05 1.63 1.65 5.71 1.56 6.44-.94.03-.09.24-.71.07-1.66l.01-.01ZM12.1 12.15h-2.09c0 1.83-.01 3.65-.01 5.48 0 1.16.06 2.23-.13 2.56-.31.61-1.11.53-1.47.41-.37-.19-.56-.45-.78-.83l-1.7.9c.24.68.7 1.24 1.29 1.63 1.78 1.2 4.86.9 5.35-1.31.08-.4.09-1.65.09-2.4v-6.44Z"/></svg>
+            </span>
+            <span class="skill-card__percent">80%</span>
+          </div>
+          <h3 class="skill-card__name">JavaScript</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="80"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M22.4 6.9c0-.4-.2-.8-.6-1L12.6.4a1.2 1.2 0 0 0-1.2 0L2.2 5.9c-.4.2-.6.6-.6 1v11c0 .4.2.8.6 1l9.2 5.5c.4.2.8.2 1.2 0l9.2-5.5c.4-.2.6-.6.6-1v-11Zm-10.4 12c-3.8 0-6.9-3.1-6.9-6.9s3.1-6.9 6.9-6.9c2.5 0 4.6 1.3 5.8 3.3l-2.9 1.7c-.6-1-1.7-1.7-2.9-1.7-1.9 0-3.5 1.6-3.5 3.5S10.1 15.5 12 15.5c1.2 0 2.3-.7 2.9-1.7l2.9 1.7c-1.2 2-3.3 3.4-5.8 3.4Z"/></svg>
+            </span>
+            <span class="skill-card__percent">75%</span>
+          </div>
+          <h3 class="skill-card__name">C++</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="75"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 9.5c0-1.4-.4-2.4-1.1-3.1-.7-.7-1.9-1-3.4-1H8.6v14h3.7c1.4 0 2.5-.4 3.3-1.1.8-.7 1.2-1.8 1.2-3.2v-1.2c1.1-.3 1.9-1 2.4-1.9.5-1 .6-2.2.3-3.5-.1-.4-.4-.7-.8-.7l-2.2.4v.3ZM11.1 8h.6c.7 0 1.2.1 1.5.4.3.3.5.7.5 1.3v4.4c0 .6-.2 1.1-.5 1.4-.3.3-.8.5-1.5.5h-.6V8Z"/></svg>
+            </span>
+            <span class="skill-card__percent">70%</span>
+          </div>
+          <h3 class="skill-card__name">C</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="70"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2A11 11 0 0 1 12 6c1 0 2.1.1 3 .4 2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>
+            </span>
+            <span class="skill-card__percent">85%</span>
+          </div>
+          <h3 class="skill-card__name">Git</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="85"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2A11 11 0 0 1 12 6c1 0 2.1.1 3 .4 2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>
+            </span>
+            <span class="skill-card__percent">80%</span>
+          </div>
+          <h3 class="skill-card__name">GitHub</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="80"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__top">
+            <span class="skill-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <span class="skill-card__percent">88%</span>
+          </div>
+          <h3 class="skill-card__name">Responsive Design</h3>
+          <div class="skill-bar"><div class="skill-bar__fill" data-percent="88"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section" id="projects">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>projects/</p>
+        <h2 class="section__title">Featured Projects</h2>
+        <p class="section__subtitle">A mix of web builds and C++ programs. Replace these with your own work.</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" type="button">All</button>
+        <button class="filter-btn" data-filter="web" type="button">Web</button>
+        <button class="filter-btn" data-filter="cpp" type="button">C++</button>
+        <button class="filter-btn" data-filter="js" type="button">JavaScript</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/00e5c7?text=Project+Screenshot" alt="Screenshot of the Portfolio Website project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Personal Portfolio Website</h3>
+            <p class="project-card__desc">A fully responsive personal portfolio built from scratch with a dark theme, glassmorphism cards and scroll animations.</p>
+            <ul class="project-card__tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web js">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/6d5dfc?text=Project+Screenshot" alt="Screenshot of the Weather Dashboard project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Weather Dashboard</h3>
+            <p class="project-card__desc">A responsive weather app that fetches live data from a public API and displays forecasts with clean data visuals.</p>
+            <ul class="project-card__tags">
+              <li>JavaScript</li><li>API</li><li>CSS Grid</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cpp">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/659ad2?text=Project+Screenshot" alt="Screenshot of the Library Management System project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Library Management System</h3>
+            <p class="project-card__desc">A console-based C++ application using OOP and file handling to manage book records, issues and returns.</p>
+            <ul class="project-card__tags">
+              <li>C++</li><li>OOP</li><li>File Handling</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="js web">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/00e5c7?text=Project+Screenshot" alt="Screenshot of the Task Manager App project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Task Manager App</h3>
+            <p class="project-card__desc">A drag-and-drop task board with local storage persistence, filtering and smooth micro-interactions.</p>
+            <ul class="project-card__tags">
+              <li>JavaScript</li><li>DOM</li><li>LocalStorage</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cpp">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/659ad2?text=Project+Screenshot" alt="Screenshot of the Student Grading System project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Student Grading System</h3>
+            <p class="project-card__desc">A C++ program that calculates grades and generates report cards using structures and arrays.</p>
+            <ul class="project-card__tags">
+              <li>C++</li><li>Structures</li><li>Logic</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <div class="project-card__media">
+            <img src="https://placehold.co/600x400/141a2e/6d5dfc?text=Project+Screenshot" alt="Screenshot of the Restaurant Landing Page project" loading="lazy">
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Restaurant Landing Page</h3>
+            <p class="project-card__desc">A visually rich, fully responsive landing page with a menu section, image gallery and reservation form.</p>
+            <ul class="project-card__tags">
+              <li>HTML</li><li>CSS</li><li>Responsive</li>
+            </ul>
+            <div class="project-card__actions">
+              <a href="#" class="btn btn--sm btn--primary" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="section section--alt" id="services">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>services.list</p>
+        <h2 class="section__title">What I Can Do</h2>
+        <p class="section__subtitle">Ways I can help bring your idea to life.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8 9-5 5 5 5M16 9l5 5-5 5M13.5 4.5 10.5 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Frontend Development</h3>
+          <p class="service-card__desc">Building interactive, accessible interfaces with clean semantic HTML, modern CSS and JavaScript.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="2" width="9" height="15" rx="1.5" stroke="currentColor" stroke-width="1.6"/><rect x="15" y="7" width="5" height="10" rx="1.2" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="service-card__title">Responsive Website Development</h3>
+          <p class="service-card__desc">Websites that look and work great on every screen, from mobile to widescreen desktop.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 3a13 13 0 0 0 0 18 13 13 0 0 0 0-18ZM3 12h18" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3 class="service-card__title">UI Design</h3>
+          <p class="service-card__desc">Designing clean, modern interface layouts with strong visual hierarchy and consistent spacing.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3v4M16 3v4M4 8h16M4 8v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m9 15 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-card__title">C++ Programming</h3>
+          <p class="service-card__desc">Writing structured, efficient C++ programs &mdash; from console applications to algorithmic problem solving.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4.5a7.5 7.5 0 1 0 6.5 11.2M12 4.5V2M18.5 5.5l1.5-1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="service-card__title">Website Maintenance</h3>
+          <p class="service-card__desc">Keeping existing sites fast, up to date and bug-free with ongoing fixes and small improvements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section" id="education">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>education.log</p>
+        <h2 class="section__title">Education</h2>
+        <p class="section__subtitle">My academic path so far.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">2023 &mdash; Present</span>
+            <h3 class="timeline__title">Bachelor's in Computer Applications</h3>
+            <p class="timeline__place">Your College / University Name</p>
+            <p class="timeline__desc">Focused on programming fundamentals, data structures, and web technologies. Maintaining a strong academic record while building projects on the side.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">2021 &mdash; 2023</span>
+            <h3 class="timeline__title">Higher Secondary Education (Science)</h3>
+            <p class="timeline__place">Your School Name</p>
+            <p class="timeline__desc">Studied Physics, Chemistry and Mathematics, and started learning C and C++ programming fundamentals.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">2021</span>
+            <h3 class="timeline__title">Secondary Education</h3>
+            <p class="timeline__place">Your School Name</p>
+            <p class="timeline__desc">Completed secondary schooling with distinction, developing an early interest in computers and logic.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE / JOURNEY ===================== -->
+    <section class="section section--alt" id="journey">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>journey.log</p>
+        <h2 class="section__title">My Developer Journey</h2>
+        <p class="section__subtitle">How I got from "Hello, World" to building full projects.</p>
+      </div>
+
+      <div class="timeline timeline--alt">
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Step 01</span>
+            <h3 class="timeline__title">Wrote my first C++ program</h3>
+            <p class="timeline__desc">Started with the fundamentals &mdash; variables, loops, and functions &mdash; and got hooked on solving logic puzzles.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Step 02</span>
+            <h3 class="timeline__title">Learned HTML &amp; CSS</h3>
+            <p class="timeline__desc">Built my first static web pages and discovered how satisfying it is to see design come to life in a browser.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Step 03</span>
+            <h3 class="timeline__title">Picked up JavaScript</h3>
+            <p class="timeline__desc">Started making pages interactive, and connected the dots between programming logic and the browser.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Step 04</span>
+            <h3 class="timeline__title">Built and shipped real projects</h3>
+            <p class="timeline__desc">Moved from tutorials to building my own web apps and C++ programs, and started using Git and GitHub to track my work.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__marker"></div>
+          <div class="timeline__card">
+            <span class="timeline__year">Now</span>
+            <h3 class="timeline__title">Continuing to learn and build</h3>
+            <p class="timeline__desc">Currently deepening my knowledge of data structures, algorithms and modern front-end practices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <p class="eyebrow eyebrow--center"><span class="eyebrow__dot"></span>contact.send()</p>
+        <h2 class="section__title">Get In Touch</h2>
+        <p class="section__subtitle">Have a project in mind or just want to say hello? Send me a message.</p>
+      </div>
+
+      <div class="contact">
+        <div class="contact__info">
+          <div class="contact-item">
+            <span class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18v12H3V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3.5 6.5 8.5 7 8.5-7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <span class="contact-item__label">Email</span>
+              <a href="mailto:alok@example.com" class="contact-item__value">alok@example.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.3" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div>
+              <span class="contact-item__label">Location</span>
+              <span class="contact-item__value">Your City, Your Country</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.08.78 2.18 0 1.57-.02 2.84-.02 3.23 0 .31.21.67.8.56A10.98 10.98 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+            </span>
+            <div>
+              <span class="contact-item__label">GitHub</span>
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item__value">github.com/yourusername</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+            </span>
+            <div>
+              <span class="contact-item__label">LinkedIn</span>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item__value">linkedin.com/in/yourusername</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name">
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              <span class="form-error" id="emailError"></span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" autocomplete="off">
+            <span class="form-error" id="subjectError"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about your project or question..."></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Send Message
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite">Your message has been sent. I'll get back to you soon!</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="#home" class="navbar__logo footer__logo">
+        <span class="navbar__logo-bracket">&lt;</span>Alok<span class="navbar__logo-bracket">/&gt;</span>
+      </a>
+
+      <ul class="footer__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer__social" aria-label="Social links">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.08.78 2.18 0 1.57-.02 2.84-.02 3.23 0 .31.21.67.8.56A10.98 10.98 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+        </a>
+        <a href="mailto:alok@example.com" aria-label="Send an email">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18v12H3V6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3.5 6.5 8.5 7 8.5-7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Alok Kumar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
